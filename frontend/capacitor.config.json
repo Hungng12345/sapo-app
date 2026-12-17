@@ -1,0 +1,9 @@
+{
+  "appId": "com.sapo.fbapp",
+  "appName": "Sapo FB App",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  }
+}

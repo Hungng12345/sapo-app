@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1015" height="530" viewBox="0 0 1015 530" style="background:#ffffff;font-family:"Segoe UI", "DejaVu Sans", Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#111111"/>
+    </marker>
+    <marker id="open-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#111111" stroke-width="1.4"/>
+    </marker>
+    <marker id="tri-empty" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 11 6 L 1 10.5 z" fill="#ffffff" stroke="#111111" stroke-width="1.3"/>
+    </marker>
+    <marker id="crow-many" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="12" markerHeight="12" orient="auto-start-reverse">
+      <path d="M 1 7 L 13 2 M 1 7 L 13 7 M 1 7 L 13 12 M 4 2 L 4 12" fill="none" stroke="#111111" stroke-width="1.2"/>
+    </marker>
+    <marker id="crow-one" viewBox="0 0 12 12" refX="2" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 4 1 L 4 11 M 8 1 L 8 11" fill="none" stroke="#111111" stroke-width="1.2"/>
+    </marker>
+  </defs>
+  <rect width="1015" height="530" fill="#ffffff"/>
+  <rect x="170" y="20" width="675" height="490" fill="#ffffff" stroke="#111111" stroke-width="1.4"/><text x="507" y="42" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111111">Phân hệ Bán hàng (POS), Bếp &amp; Bar (KDS) và Đặt bàn</text>
+  <g stroke="#111111" stroke-width="1.5" fill="none">
+    <circle cx="76" cy="129" r="10" fill="#ffffff"/>
+    <line x1="76" y1="139" x2="76" y2="163"/>
+    <line x1="60" y1="147" x2="92" y2="147"/>
+    <line x1="76" y1="163" x2="63" y2="181"/>
+    <line x1="76" y1="163" x2="89" y2="181"/>
+  </g>
+  <text x="76" y="196.5" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="700" font-style="normal" fill="#111111">Phục vụ</text>
+<text x="76" y="211.5" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="700" font-style="normal" fill="#111111">(STAFF)</text>
+  <g stroke="#111111" stroke-width="1.5" fill="none">
+    <circle cx="76" cy="339" r="10" fill="#ffffff"/>
+    <line x1="76" y1="349" x2="76" y2="373"/>
+    <line x1="60" y1="357" x2="92" y2="357"/>
+    <line x1="76" y1="373" x2="63" y2="391"/>
+    <line x1="76" y1="373" x2="89" y2="391"/>
+  </g>
+  <text x="76" y="406.5" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="700" font-style="normal" fill="#111111">Thu ngân</text>
+<text x="76" y="421.5" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="700" font-style="normal" fill="#111111">(CASHIER)</text>
+  <g stroke="#111111" stroke-width="1.5" fill="none">
+    <circle cx="938" cy="219" r="10" fill="#ffffff"/>
+    <line x1="938" y1="229" x2="938" y2="253"/>
+    <line x1="922" y1="237" x2="954" y2="237"/>
+    <line x1="938" y1="253" x2="925" y2="271"/>
+    <line x1="938" y1="253" x2="951" y2="271"/>
+  </g>
+  <text x="938" y="286.5" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="700" font-style="normal" fill="#111111">Bếp / Bar</text>
+<text x="938" y="301.5" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="700" font-style="normal" fill="#111111">(KITCHEN)</text><line x1="96" y1="155" x2="198" y2="88" stroke="#111111" stroke-width="1.15"/><line x1="96" y1="155" x2="198" y2="156" stroke="#111111" stroke-width="1.15"/><line x1="96" y1="155" x2="198" y2="224" stroke="#111111" stroke-width="1.15"/><line x1="96" y1="155" x2="198" y2="292" stroke="#111111" stroke-width="1.15"/><line x1="96" y1="365" x2="198" y2="156" stroke="#111111" stroke-width="1.15"/><line x1="96" y1="365" x2="198" y2="292" stroke="#111111" stroke-width="1.15"/><line x1="96" y1="365" x2="198" y2="364" stroke="#111111" stroke-width="1.15"/><line x1="96" y1="365" x2="198" y2="442" stroke="#111111" stroke-width="1.15"/><line x1="918" y1="245" x2="818" y2="224" stroke="#111111" stroke-width="1.15"/><line x1="918" y1="245" x2="818" y2="292" stroke="#111111" stroke-width="1.15"/>
+  <line x1="574" y1="88" x2="442" y2="88" stroke="#222222" stroke-width="1.15" stroke-dasharray="5,4" marker-end="url(#open-arr)"/>
+  <rect x="477.4" y="80" width="61.2" height="16" fill="#ffffff"/>
+  <text x="508" y="88" text-anchor="middle" dominant-baseline="central" font-size="10.5" font-style="italic" fill="#111111">«extend»</text>
+  <line x1="574" y1="156" x2="442" y2="156" stroke="#222222" stroke-width="1.15" stroke-dasharray="5,4" marker-end="url(#open-arr)"/>
+  <rect x="477.4" y="148" width="61.2" height="16" fill="#ffffff"/>
+  <text x="508" y="156" text-anchor="middle" dominant-baseline="central" font-size="10.5" font-style="italic" fill="#111111">«extend»</text>
+  <line x1="442" y1="224" x2="574" y2="224" stroke="#222222" stroke-width="1.15" stroke-dasharray="5,4" marker-end="url(#open-arr)"/>
+  <rect x="474.2" y="216" width="67.6" height="16" fill="#ffffff"/>
+  <text x="508" y="224" text-anchor="middle" dominant-baseline="central" font-size="10.5" font-style="italic" fill="#111111">«include»</text>
+  <line x1="442" y1="364" x2="574" y2="364" stroke="#222222" stroke-width="1.15" stroke-dasharray="5,4" marker-end="url(#open-arr)"/>
+  <rect x="477.4" y="356" width="61.2" height="16" fill="#ffffff"/>
+  <text x="508" y="364" text-anchor="middle" dominant-baseline="central" font-size="10.5" font-style="italic" fill="#111111">«extend»</text>
+  <line x1="574" y1="442" x2="442" y2="442" stroke="#222222" stroke-width="1.15" stroke-dasharray="5,4" marker-end="url(#open-arr)"/>
+  <rect x="477.4" y="434" width="61.2" height="16" fill="#ffffff"/>
+  <text x="508" y="442" text-anchor="middle" dominant-baseline="central" font-size="10.5" font-style="italic" fill="#111111">«extend»</text>
+  <ellipse cx="320" cy="88" rx="122" ry="23" fill="#ffffff" stroke="#111111" stroke-width="1.35"/>
+  <text x="320" y="88" text-anchor="middle" dominant-baseline="central" font-size="11.8" font-weight="500" font-style="normal" fill="#111111">Chọn khu vực &amp; bàn</text>
+  <ellipse cx="320" cy="156" rx="122" ry="23" fill="#ffffff" stroke="#111111" stroke-width="1.35"/>
+  <text x="320" y="156" text-anchor="middle" dominant-baseline="central" font-size="11.8" font-weight="500" font-style="normal" fill="#111111">Tìm kiếm &amp; thêm món</text>
+  <ellipse cx="320" cy="224" rx="122" ry="23" fill="#ffffff" stroke="#111111" stroke-width="1.35"/>
+  <text x="320" y="224" text-anchor="middle" dominant-baseline="central" font-size="11.8" font-weight="500" font-style="normal" fill="#111111">Gửi phiếu báo Bếp &amp; Bar</text>
+  <ellipse cx="320" cy="292" rx="122" ry="23" fill="#ffffff" stroke="#111111" stroke-width="1.35"/>
+  <text x="320" y="292" text-anchor="middle" dominant-baseline="central" font-size="11.8" font-weight="500" font-style="normal" fill="#111111">Tạo / Sửa / Check-in đặt bàn</text>
+  <ellipse cx="320" cy="364" rx="122" ry="23" fill="#ffffff" stroke="#111111" stroke-width="1.35"/>
+  <text x="320" y="364" text-anchor="middle" dominant-baseline="central" font-size="11.8" font-weight="500" font-style="normal" fill="#111111">Giảm giá hóa đơn / Hủy đơn</text>
+  <ellipse cx="320" cy="442" rx="122" ry="23" fill="#ffffff" stroke="#111111" stroke-width="1.35"/>
+  <text x="320" y="442" text-anchor="middle" dominant-baseline="central" font-size="11.8" font-weight="500" font-style="normal" fill="#111111">Thanh toán (Tiền mặt/QR/Thẻ)</text>
+  <ellipse cx="696" cy="88" rx="122" ry="23" fill="#ffffff" stroke="#111111" stroke-width="1.35"/>
+  <text x="696" y="88" text-anchor="middle" dominant-baseline="central" font-size="11.8" font-weight="500" font-style="normal" fill="#111111">Chuyển / Gộp bàn</text>
+  <ellipse cx="696" cy="156" rx="122" ry="23" fill="#ffffff" stroke="#111111" stroke-width="1.35"/>
+  <text x="696" y="156" text-anchor="middle" dominant-baseline="central" font-size="11.8" font-weight="500" font-style="normal" fill="#111111">Thêm ghi chú &amp; topping</text>
+  <ellipse cx="696" cy="224" rx="122" ry="23" fill="#ffffff" stroke="#111111" stroke-width="1.35"/>
+  <text x="696" y="224" text-anchor="middle" dominant-baseline="central" font-size="11.8" font-weight="500" font-style="normal" fill="#111111">Lọc trạm Bar / Bếp &amp; âm báo</text>
+  <ellipse cx="696" cy="292" rx="122" ry="23" fill="#ffffff" stroke="#111111" stroke-width="1.35"/>
+  <text x="696" y="292" text-anchor="middle" dominant-baseline="central" font-size="11.8" font-weight="500" font-style="normal" fill="#111111">Chuyển trạng thái chế biến</text>
+  <ellipse cx="696" cy="364" rx="122" ry="23" fill="#ffffff" stroke="#111111" stroke-width="1.35"/>
+  <text x="696" y="364" text-anchor="middle" dominant-baseline="central" font-size="11.8" font-weight="500" font-style="normal" fill="#111111">Xác thực PIN Quản lý</text>
+  <ellipse cx="696" cy="442" rx="122" ry="23" fill="#ffffff" stroke="#111111" stroke-width="1.35"/>
+  <text x="696" y="442" text-anchor="middle" dominant-baseline="central" font-size="11.8" font-weight="500" font-style="normal" fill="#111111">In hóa đơn nhiệt K80</text>
+</svg>

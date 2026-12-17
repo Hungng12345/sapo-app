@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:18-alpine
+    container_name: sapo-postgres
+    restart: always
+    environment:
+      POSTGRES_DB: sapo_fb_db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: hung24082005
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
